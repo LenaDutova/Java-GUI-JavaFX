@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- with JavaScript script engine: specified language
+ <?language javascript?>
+ -->
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+
+<VBox
+        xmlns:fx="http://javafx.com/fxml"
+        fx:controller="rut.gui.javafx.fxml.CounterController"
+        stylesheets="@styles.css"
+
+        alignment="CENTER"
+        spacing="20.0">
+
+    <Label
+            fx:id="counterText"
+            text="0"
+            onMouseClicked="#onCounterClicked"
+    />
+<!-- with JavaScript script engine: add listener
+ onMouseClicked="jsCounterClicked()"
+ -->
+
+    <HBox
+            alignment="BOTTOM_CENTER"
+            spacing="20.0">
+
+        <Button
+                text="Reset"
+                alignment="BOTTOM_LEFT"
+                onAction="#onResetButtonClick"/>
+        <Button
+                text="Click"
+                alignment="BOTTOM_RIGHT"
+                onAction="#onCounterButtonClick"/>
+
+    </HBox>
+
+    <!-- with JavaScript script engine: script into fxml
+    <fx:script>
+        function jsCounterClicked(){
+            counterText.setTextFill(Color.RED);
+        }
+    </fx:script>
+    -->
+
+</VBox>

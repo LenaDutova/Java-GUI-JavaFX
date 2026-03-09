@@ -1,0 +1,9 @@
+Label {
+    -fx-font-size: 72px;
+    -fx-font-style: bold;
+    -fx-padding: 20;
+}
+
+Button {
+    -fx-pref-width: 120px;
+}
